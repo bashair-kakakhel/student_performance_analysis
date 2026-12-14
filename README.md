@@ -1,51 +1,76 @@
 # Student Performance Analysis
 
-University Student Performance Analysis and ML Data Preparation System, a minor assignment for **Programming Fundamentals for Artificial Intelligence (PFAI)**.
+University Student Performance Analysis and ML Data Preparation System — a minor assignment for **Programming Fundamentals for Artificial Intelligence (PFAI)** at City University of Science & Information Technology (CUSIT).
 
-## Purpose
+## Project Overview
 
-Analyze and visualize student performance (attendance, study hours, assignment, quiz and final marks) and prepare the data for a future Pass/Fail prediction model. **No ML model is trained in this project.**
+This project analyzes university student academic performance using Python. It uses Pandas for data analysis, Matplotlib for data visualization, and Scikit-learn for preparing data for a future machine learning model.
 
-## Tools / Libraries
+**Note:** No machine learning model is trained in this project.
 
-* Python 3
-* Pandas
-* Matplotlib
-* Scikit-learn (`train\_test\_split` only)
-* Jupyter Notebook
-* Git \& GitHub
+## Dataset Information
 
-## Features
+The dataset contains 15 student records with the following attributes:
 
-* Dataset of 18 students built as a Pandas DataFrame
-* Basic analysis: average/highest/lowest final marks, shape, dtypes, missing values
-* Five charts: line, vertical bar, horizontal bar, scatter, histogram
-* Written interpretation of the graphs
-* `Pass` column (Final\_Marks >= 60 -> 1, otherwise 0), feature matrix `X` and target `y`
-* 75/25 train/test split (`random\_state=42`) with verification
+- Student_ID
+- Student_Name
+- Attendance
+- Study_Hours
+- Assignment_Marks
+- Quiz_Marks
+- Final_Marks
+
+## Technologies Used
+
+- Python
+- Pandas
+- Matplotlib
+- Scikit-learn
+- Git
+- GitHub
+
+## Project Features
+
+1. Student dataset creation and basic analysis.
+2. Calculation of average, highest, and lowest final marks.
+3. Data visualization using graphs.
+4. Interpretation of student performance trends.
+5. Pass/Fail classification column creation.
+6. Feature and target selection.
+7. Training and testing data preparation.
+8. Git and GitHub version control.
 
 ## How to Run
 
+Install the required libraries:
+
 ```bash
-git clone https://github.com/<your-username>/Student\_Performance\_Analysis.git
-cd Student\_Performance\_Analysis
-pip install -r requirements.txt
-jupyter notebook Student\_Performance\_Analysis.ipynb
+pip install pandas matplotlib scikit-learn
 ```
 
-Then choose **Kernel > Restart \& Run All**.
+Run the Python file:
+
+```bash
+python student_performance_analysis.py
+```
 
 ## Project Structure
 
-```
-Student\_Performance\_Analysis/
-├── Student\_Performance\_Analysis.ipynb
+```text
+student_performance_analysis/
+├── student_performance_analysis.py
 ├── README.md
-├── requirements.txt
-└── .gitignore
+└── screenshots.pdf
 ```
 
 ## Author
 
-*Bashair Shah Kakakhel* 
+**Bashair Shah Kakakhel**
 
+Course: Programming Fundamentals for Artificial Intelligence (PFAI)
+
+University: City University of Science & Information Technology (CUSIT)
+
+## Purpose
+
+This project was developed as a PFAI minor assignment to demonstrate Python programming, data analysis, visualization, machine learning data preparation, and GitHub version control.
