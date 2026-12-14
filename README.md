@@ -52,7 +52,7 @@ pip install pandas matplotlib scikit-learn jupyter
 
 ## Author
 
-Student Name: Bashair Shah Kakakhel
+Name: Bashair Shah Kakakhel
 
 
 Course: Programming Fundamentals for Artificial Intelligence (PFAI)
